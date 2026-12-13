@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+creditcard.csv
+reference_data.csv
+production_logs.csv
+model.pkl
